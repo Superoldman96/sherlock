@@ -11,10 +11,12 @@ DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
+Gumroad
 Hashnode
 Hubski
 Instapaper
 Linktree
+Memrise
 ObservableHQ
 Odysee
 PCGamer
@@ -27,7 +29,6 @@ Scribd
 Shelf
 SlideShare
 Spotify
-Trakt
 TryHackMe
 Velomania
 Vero
@@ -43,4 +44,3 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
-xHamster
