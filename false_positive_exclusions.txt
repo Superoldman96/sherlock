@@ -4,15 +4,14 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Audiojungle
 BabyRu
 Blogger
-Carbonmade
 Championat
 Chatujme.cz
 Codolio
 DeviantArt
 Discord.bio
-F3.cool
 GaiaOnline
 GeeksforGeeks
 Hashnode
@@ -24,7 +23,6 @@ Memrise
 ObservableHQ
 Odysee
 PCGamer
-Pornhub
 Rarible
 Realmeye
 Reddit
@@ -39,7 +37,6 @@ TryHackMe
 Velomania
 Vero
 Wikipedia
-Wordnik
 YandexMusic
 authorSTREAM
 dailykos
